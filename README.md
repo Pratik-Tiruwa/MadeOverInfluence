@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="artifacts/moi-website/public/moi-logo-transparent.png" alt="MadeOverInfluence Logo" width="220" />
+  <img src="artifacts/moi-website/public/moi-logo-transparent.png" alt="MadeOverInfluence Logo" width="260" />
   
   <br />
   <br />
@@ -28,37 +28,37 @@
 
 ### 🎬 Live Demos
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/creators-demo.gif" alt="Our Creators Horizontal Scroll Demo" width="100%" />
-      <br />
-      <sub><b>Our Creators</b> — Smooth horizontal roster carousel</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/works-demo.gif" alt="Our Works Portfolio Scroll Demo" width="100%" />
-      <br />
-      <sub><b>Our Works</b> — Campaign video portfolio scroll</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="docs/screenshots/creators-demo.webp" alt="Our Creators Horizontal Scroll Demo" width="100%" />
+  <br />
+  <sub><b>Our Creators</b> — Smooth horizontal roster carousel</sub>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="docs/screenshots/works-demo.webp" alt="Our Works Portfolio Scroll Demo" width="100%" />
+  <br />
+  <sub><b>Our Works</b> — Campaign video portfolio scroll</sub>
+</div>
+
+<br />
 
 ### 🖼️ Highlights
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/impact.png" alt="MadeOverInfluence Impact Section" width="100%" />
-      <br />
-      <sub><b>Our Impact</b> — Reach metrics &amp; campaign showcase</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/screenshots/services.png" alt="MadeOverInfluence Services Section" width="100%" />
-      <br />
-      <sub><b>Our Services</b> — Dedicated solutions for creators &amp; brands</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="docs/screenshots/impact.png" alt="MadeOverInfluence Impact Section" width="100%" />
+  <br />
+  <sub><b>Our Impact</b> — Reach metrics &amp; campaign showcase</sub>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="docs/screenshots/services.png" alt="MadeOverInfluence Services Section" width="100%" />
+  <br />
+  <sub><b>Our Services</b> — Dedicated solutions for creators &amp; brands</sub>
+</div>
 
 ---
 
