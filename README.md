@@ -16,6 +16,52 @@
 
 ---
 
+## 📸 Preview
+
+<div align="center">
+  <img src="docs/screenshots/hero.png" alt="MadeOverInfluence Hero Section" width="100%" />
+  <br />
+  <sub><b>Hero Section</b> — Creator-first talent management landing page</sub>
+</div>
+
+<br />
+
+### 🎬 Live Demos
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/creators-demo.gif" alt="Our Creators Horizontal Scroll Demo" width="100%" />
+      <br />
+      <sub><b>Our Creators</b> — Smooth horizontal roster carousel</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/works-demo.gif" alt="Our Works Portfolio Scroll Demo" width="100%" />
+      <br />
+      <sub><b>Our Works</b> — Campaign video portfolio scroll</sub>
+    </td>
+  </tr>
+</table>
+
+### 🖼️ Highlights
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/impact.png" alt="MadeOverInfluence Impact Section" width="100%" />
+      <br />
+      <sub><b>Our Impact</b> — Reach metrics &amp; campaign showcase</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/services.png" alt="MadeOverInfluence Services Section" width="100%" />
+      <br />
+      <sub><b>Our Services</b> — Dedicated solutions for creators &amp; brands</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## ⚡ Core Features
 
 - **Architected for Speed:** Built on React 19 and Vite, ensuring near-instantaneous load times and a seamless user journey.
